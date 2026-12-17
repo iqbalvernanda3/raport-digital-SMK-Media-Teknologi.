@@ -1,0 +1,6 @@
+{
+  "name": "Raport Digital",
+  "description": "Aplikasi Raport Digital SMK Media Teknologi dengan algoritma K-Means Clustering untuk pengelompokan pencapaian akademik siswa berbasis Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

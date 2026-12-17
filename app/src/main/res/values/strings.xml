@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Raport Digital</string>
+    <string name="institution_name">SMK Media Teknologi</string>
+    <string name="app_tagline">Sistem Penilaian Akademik &amp; K-Means Clustering</string>
+    <string name="login_title">Masuk ke Akun</string>
+    <string name="logout_label">Keluar</string>
+    <string name="clustering_disclaimer">Hasil clustering hanya merupakan informasi pendukung evaluasi dan pembinaan akademik, bukan penentu kelulusan siswa.</string>
+</resources>
